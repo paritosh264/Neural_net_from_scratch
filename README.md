@@ -111,7 +111,7 @@ label, pixel1, pixel2, ..., pixel784
 ```
 
 - 📦 **Download (CSV format):** [MNIST in CSV on Kaggle](https://www.kaggle.com/datasets/oddrationale/mnist-in-csv). You need a free Kaggle account. Get `mnist_train.csv`.
-- 🌐 Original source: [Yann LeCun's MNIST page](http://yann.lecun.com/exdb/mnist/)
+
 
 > 💡 You **don't need the dataset** just to try the drawing app. A trained `mnist_model.npz` is included, so you can jump straight to [step 3](#-how-to-run).
 
@@ -127,8 +127,8 @@ label, pixel1, pixel2, ..., pixel784
 ### 📦 1. Install
 
 ```bash
-git clone https://github.com/paritosh264/<your-repo-name>.git
-cd <your-repo-name>
+git clone https://github.com/paritosh264/<Neural_net_from_scratch>.git
+cd <Neural_net_from_scratch>
 
 pip install numpy pandas matplotlib opencv-python scipy
 ```
